@@ -1,1 +1,3 @@
 [Lab - Process Monitor.docx](https://github.com/Michaelfoop/SyssyClass/files/12649466/Lab.-.Process.Monitor.docx) 
+
+In this journal, I first downloaded 7-zip and Process Explorer. I extracted the 7-zip file and launched the Process Explorer. I opened 7zFM.exe in the Process Explorer and looked through the info it showed me, like the threads tab. I then tested the calculator app to see where it was located and how it ran according to Process Explorer. After I tested out calculator, I used the CPU simulator and wrote down the details about that
