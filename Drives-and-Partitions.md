@@ -1,1 +1,3 @@
 [Lab - Drives and Partitions.docx](https://github.com/Michaelfoop/SyssyClass/files/12716709/Lab.-.Drives.and.Partitions.docx)
+
+In this journal, I explored Disk Management in VM workstation. I would see the physical disks and their capabilities, how many partitions there were, and other statistics. I then used "diskpart" which shows me some stats about the disks I was using, like size, label, type, status, etc. After, I used "chkdsk" which just checks on the disk I'm currently using.  
