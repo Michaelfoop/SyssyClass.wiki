@@ -1,1 +1,3 @@
 [I_0 Lab #2.docx](https://github.com/Michaelfoop/SyssyClass/files/12918560/I_0.Lab.2.docx)
+
+In this journal, I used the Ubuntu VM. I installed "htop iotop" and ran "sudo iotop" to see a bunch of IOs or something like that. I then used "sudo apt install sysstat -y" and ran "sudo iostat" to see stats about my system. After that, I installed "sysbench" through the terminal and ran "sysbench --test=memory-block-size=1M --memory-total-size=10G run" and recorded the latency results
