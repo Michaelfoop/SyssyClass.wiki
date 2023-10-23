@@ -1,1 +1,3 @@
 [I_0 Lab #1.docx](https://github.com/Michaelfoop/SyssyClass/files/12883780/I_0.Lab.1.docx)
+
+In this journal, I explored Device Manager and looked through some things like port addresses. I then closed that and opened Performance Monitor. It showed me what looked like a heart beat monitor for specific things running on the computer. I added "Avg. Disk Bytes/Read" and saw how much activity that had. After looking at that, I used two others of my choice, those being "Avg. Disk Bytes/Transfer" and "Avg. Disk Bytes/Read" and documented those in the lab. After that, I made a perfmon report and submitted it
