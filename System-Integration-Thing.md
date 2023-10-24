@@ -1,7 +1,6 @@
 [System Integration (1).docx](https://github.com/Michaelfoop/SyssyClass/files/12921453/System.Integration.1.docx)
 
-1. 
-CPU = Intel (Core i7-13700)
+1. CPU = Intel (Core i7-13700)
 Motherboard = ATX
 GPU = Intel (Arc A750)
 Ram = 32GB DDR4
@@ -11,8 +10,7 @@ Optical Drive = CD-ROM
 It has 500-599 watts
 
 
-2. 
-Changing to a Core i5-13600KF adds 100 more watt output
+2. Changing to a Core i5-13600KF adds 100 more watt output
 Changing to a E-ATX motherboard also adds 100 more watt output
 Changing to an Arc A380 decreases the watt output by 200 watts
 
