@@ -18,3 +18,7 @@
 	Allows the user to change various characteristics or attributes of a computer file or directory
 9. What does the xcopy command do and what is its syntax?
 	It copies files or groups of files to and from directories
+
+
+
+This HW has taught me all about which commands can be used to remove, create, and edit specific directories from the terminal, with RD being to delete directories, MD to create directories, type to show the contents of text files, attrib to change specific attributes of a directory, and some others. I also learned about what Powershell, scripts, and command shells are
