@@ -1,0 +1,3 @@
+[Lab - Scripting #1.docx](https://github.com/Michaelfoop/SyssyClass/files/13206491/Lab.-.Scripting.1.docx)
+
+In this lab, I learned how to use Powershell and a lot of the commands that come with it. I started with making a file on notepad and naming it "this_is_important.ps1" and then testng the "get-filehash" command to see the Sha256 hash of it. After that, I used a command that is supposed to unblock scripting so I can start experimenting scripts. When I did, I made a file on notepad and named it getdate.ps1 and its purpose was to show the current date. After that I learned scraping, which is a command that looks for any link associated with whatever you tell it to look up inside of some quotation marks. I scraped google, apple, and some other websites to test it out.
