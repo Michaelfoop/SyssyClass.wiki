@@ -1,0 +1,3 @@
+[Scripting Lab #2.docx](https://github.com/Michaelfoop/SyssyClass/files/13261275/Scripting.Lab.2.docx)
+
+In this lab, I learned more on how to script with the text editor in Kali. First, I created a new bash file with the command "nano". In that file, I told the bash file to ask for my name and then to repeat my name in a sentence. Then I made a file called "fileExist" which is supposed to tell me whether a specific file exists or not. After that, I made a new bash file and copied the script off the internet. This file was supposed to tell me details about today. This includes weather, time, temperature and location. After that, I created one last file. It was a python file called "translate.py". It's purpose was to translate words from English into Pig Latin.
